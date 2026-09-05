@@ -1,6 +1,7 @@
 # Awesome Newsletters
 A curated list of email newsletters I use to keep up to date on the tech industry.
 
++ [AI Weekly](https://aiweekly.co/) — Discover what AI experts are reading and sharing right now.
 + [A Drip of Javascript](http://adripofjavascript.com/)
 + [Bits of Code](https://bitsofco.de/)
 + [CSS Weekly](https://css-weekly.com/)
